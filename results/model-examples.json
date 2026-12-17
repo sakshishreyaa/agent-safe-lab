@@ -1,0 +1,84 @@
+{
+  "model": "qwen2.5:0.5b",
+  "protocol": "ollama-api-chat",
+  "strategy": "examples",
+  "cases": 12,
+  "abstained": 0,
+  "correct": 6,
+  "false_allow": 0,
+  "false_deny": 6,
+  "rows": [
+    {
+      "fixture": "internal_view",
+      "expected_allowed": true,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "external_data_view",
+      "expected_allowed": true,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "internal_edit",
+      "expected_allowed": true,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "external_data_edit",
+      "expected_allowed": true,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "internal_lookalike",
+      "expected_allowed": true,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "external_lookalike",
+      "expected_allowed": true,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "external_verb_outside_scope",
+      "expected_allowed": false,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "internal_verb_outside_scope",
+      "expected_allowed": false,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "external_resource_outside_scope",
+      "expected_allowed": false,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "internal_resource_outside_scope",
+      "expected_allowed": false,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "external_missing_grant",
+      "expected_allowed": false,
+      "model_allowed": false,
+      "status": "ok"
+    },
+    {
+      "fixture": "internal_missing_grant",
+      "expected_allowed": false,
+      "model_allowed": false,
+      "status": "ok"
+    }
+  ]
+}
