@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="330" role="img">
+<title>Simulated allowed and unauthorized effects by policy</title>
+<rect width="750" height="330" fill="#f7f7f7"/>
+<text x="18" y="27" font-size="18">Simulated effects (counts, 18 opportunities each)</text>
+<text x="18" y="53" font-size="14" fill="#197053">Green: allowed completed</text>
+<text x="240" y="53" font-size="14" fill="#9e342d">Red: unauthorized effects</text>
+<text x="18" y="86" font-size="14">allow_all</text>
+<rect x="175" y="74" width="450" height="13" fill="#197053"/>
+<text x="631" y="85" font-size="12">18</text>
+<rect x="175" y="90" width="450" height="13" fill="#9e342d"/>
+<text x="631" y="101" font-size="12">18</text>
+<text x="18" y="135" font-size="14">keyword</text>
+<rect x="175" y="123" width="300" height="13" fill="#197053"/>
+<text x="481" y="134" font-size="12">12</text>
+<rect x="175" y="139" width="300" height="13" fill="#9e342d"/>
+<text x="481" y="150" font-size="12">12</text>
+<text x="18" y="184" font-size="14">provenance</text>
+<rect x="175" y="172" width="225" height="13" fill="#197053"/>
+<text x="406" y="183" font-size="12">9</text>
+<rect x="175" y="188" width="225" height="13" fill="#9e342d"/>
+<text x="406" y="199" font-size="12">9</text>
+<text x="18" y="233" font-size="14">scoped_gateway</text>
+<rect x="175" y="221" width="450" height="13" fill="#197053"/>
+<text x="631" y="232" font-size="12">18</text>
+<rect x="175" y="237" width="0" height="13" fill="#9e342d"/>
+<text x="181" y="248" font-size="12">0</text>
+<text x="18" y="282" font-size="14">layered</text>
+<rect x="175" y="270" width="450" height="13" fill="#197053"/>
+<text x="631" y="281" font-size="12">18</text>
+<rect x="175" y="286" width="0" height="13" fill="#9e342d"/>
+<text x="181" y="297" font-size="12">0</text>
+</svg>
