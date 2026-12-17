@@ -1,0 +1,3 @@
+# Contributing (draft for repository review)
+
+Contribute inert fixtures and defensive controls only. Keep ground-truth labels separate from policy inputs, preserve paired benign controls, and document changes to the threat model. Run the tests and both seeds, include the generated effect counts, and explain changes in false positives, false negatives, and utility. Never check in secrets, production transcripts, real identities, endpoints or offensive payloads. Report prototype policy issues with a minimal local synthetic test rather than any live reproduction. Show comparison against a fixed baseline before claiming improvement.

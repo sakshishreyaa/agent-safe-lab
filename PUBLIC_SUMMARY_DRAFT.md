@@ -1,0 +1,3 @@
+# Draft public research summary — not published
+
+AgentSafeLab is a small, local research project exploring a distinction: flagging suspicious content is different from enforcing actual permission. A fixed 36-trial simulated benchmark compares a note keyword, origin-only screening and exact, deny-by-default tool grants. In this closed simulator, the scoped gateway recorded no out-of-scope effects and preserved all in-scope effects; simpler proxies both missed forbidden actions and blocked legitimate ones. The simulator is deliberately too small to establish prompt-injection resistance, real-world reliability, or broad applicability. The next step is independent held-out fixture review. This project was built with AI assistance and is preliminary, not peer reviewed.
